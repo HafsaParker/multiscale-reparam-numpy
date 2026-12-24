@@ -10,8 +10,10 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-NAMES = {"plain": "Plain 5x5", "fixed": "Fixed-mix", "rsf": "RSF"}
-COLORS = {"plain": "#2E86AB", "fixed": "#6A994E", "rsf": "#F18F01"}
+import plotstyle
+
+plotstyle.apply()
+NAMES, COLORS = plotstyle.NAMES, plotstyle.PALETTE
 ORDER = ["plain", "fixed", "rsf"]
 
 
@@ -67,7 +69,7 @@ def main():
         w.writerow(header)
         w.writerows(rows)
 
-    fig, ax = plt.subplots(1, 2, figsize=(11, 4))
+    fig, ax = plt.subplots(1, 2, figsize=(11, 4.2))
     seen = set()
     for r in res:
         h = r["history"]
@@ -83,7 +85,7 @@ def main():
         x.grid(alpha=0.3)
         x.legend()
     fig.tight_layout()
-    fig.savefig(os.path.join(a.out, "curves.png"), dpi=150)
+    fig.savefig(os.path.join(a.out, "curves.png"))
     print("\nsaved results_table.md, results.csv, curves.png")
 
 

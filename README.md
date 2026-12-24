@@ -55,3 +55,7 @@ python prune_sensitivity.py --runs runs/plain_half_s0 runs/rsf_half_s0 --data da
 ```
 
 Fashion-MNIST downloads automatically into `--data` on the first run.
+
+## Authors
+- Hafsa Parker
+- Sadia Amin

@@ -1,0 +1,32 @@
+[
+  {
+    "run": "plain_half_s0",
+    "kind": "plain",
+    "seed": 0,
+    "sparsity": 0.5,
+    "ft_epochs": 2,
+    "acc_dense": 0.9201,
+    "acc_pruned_no_ft": 0.5157,
+    "acc_after_ft": 0.9181
+  },
+  {
+    "run": "fixed_half_s0",
+    "kind": "fixed",
+    "seed": 0,
+    "sparsity": 0.5,
+    "ft_epochs": 2,
+    "acc_dense": 0.9182,
+    "acc_pruned_no_ft": 0.1368,
+    "acc_after_ft": 0.9164
+  },
+  {
+    "run": "rsf_half_s0",
+    "kind": "rsf",
+    "seed": 0,
+    "sparsity": 0.5,
+    "ft_epochs": 2,
+    "acc_dense": 0.9199,
+    "acc_pruned_no_ft": 0.1647,
+    "acc_after_ft": 0.9185
+  }
+]

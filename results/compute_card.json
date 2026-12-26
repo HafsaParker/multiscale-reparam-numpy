@@ -1,0 +1,32 @@
+{
+  "host": "CPU: Intel(R) Xeon(R) CPU @ 2.20GHz (4 logical cores)\nOS: Linux-6.18.67+-x86_64-with-glibc2.39\nPython: 3.13.18  NumPy: 2.1.3",
+  "rows": [
+    {
+      "Model": "Plain 5x5",
+      "Train params": "10,522",
+      "Deployed params": "10,522",
+      "Size (KB, fp32)": "47.8",
+      "Train s/epoch": "592.8",
+      "Inference ms (b=1)": "3.3",
+      "Inference ms (b=64)": "207.0"
+    },
+    {
+      "Model": "RSF (branched, training form)",
+      "Train params": "13,714",
+      "Deployed params": "10,522",
+      "Size (KB, fp32)": "64.5",
+      "Train s/epoch": "936.6",
+      "Inference ms (b=1)": "6.9",
+      "Inference ms (b=64)": "348.3"
+    },
+    {
+      "Model": "RSF (merged, deployed form)",
+      "Train params": "13,714",
+      "Deployed params": "10,522",
+      "Size (KB, fp32)": "47.8",
+      "Train s/epoch": "-",
+      "Inference ms (b=1)": "5.3",
+      "Inference ms (b=64)": "213.3"
+    }
+  ]
+}
